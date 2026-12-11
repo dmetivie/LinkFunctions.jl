@@ -1,0 +1,8 @@
+[deps]
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+Bijectors = "76274a88-744f-5084-9051-94815aaf08c4"
+ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
+LinkFunctions = "fa965eab-f9a2-49de-8293-bc60088b3cbc"
+
+[sources]
+LinkFunctions = {path = ".."}

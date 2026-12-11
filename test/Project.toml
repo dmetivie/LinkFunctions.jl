@@ -1,0 +1,6 @@
+[deps]
+LinkFunctions = "fa965eab-f9a2-49de-8293-bc60088b3cbc"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[sources]
+LinkFunctions = {path = ".."}
